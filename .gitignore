@@ -1,0 +1,47 @@
+# === Runtime state — contains real holdings, trade history, account data ===
+bot_state.json
+bot_state.*.json
+*state*.json
+!bot_config.example.json
+
+# === Live configuration — contains personal watchlist ===
+bot_config.json
+美股/bot_config.json
+台股/bot_config.json
+
+# === Logs ===
+*.log
+bot_run.log
+bot_output.log
+
+# === Research notes — personal investment theses and decisions ===
+research/
+theses/
+
+# === Credentials ===
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# === OS / editor ===
+.DS_Store
+Thumbs.db
+*.bak
+*.swp
+
+# === Local agent settings ===
+.claude/settings.local.json
+
+# === Screenshots / scratch ===
+*.png
+*.jpg
