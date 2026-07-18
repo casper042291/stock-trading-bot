@@ -91,8 +91,12 @@ layer is confined to reading state and producing analysis for a human to act on.
 - An Alpaca account (use **paper trading**)
 
 ```bash
-pip install requests pandas numpy yfinance
+pip install requests yfinance
 ```
+
+Technical indicators are implemented from scratch using only the standard library —
+no pandas or numpy dependency. `yfinance` is used only for fundamentals and the
+Taiwan-market data layer.
 
 ### Credentials
 
